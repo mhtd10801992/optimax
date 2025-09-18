@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>KPI Dashboard</title>
+    <link rel="stylesheet" href="./style1.css" />
+  </head>
+  <section>
+    <header>
+      <h1>Cockpit Module KPI Dashboard</h1>
+    </header>
+  
+  <section class="index">
+  
+  <div class="kpi-card">
+    <button class="kpi-icon-btn" aria-label="Cycle Time">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.0.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path d="M545.7 304.1C528.1 302.9 512.8 316.1 511.5 333.8C508.2 380.8 487.9 423.2 456.7 454.8L425 423C418.1 416.1 407.8 414.1 398.8 417.8C389.8 421.5 384 430.3 384 440L384 552C384 565.3 394.7 576 408 576L520 576C529.7 576 538.5 570.2 542.2 561.2C545.9 552.2 543.9 541.9 537 535L502 500C543.7 457.8 570.9 401.2 575.4 338.2C576.6 320.6 563.4 305.3 545.7 304zM103 105L138 140C96.3 182.2 69.1 238.8 64.6 301.8C63.4 319.4 76.6 334.7 94.3 336C112 337.3 127.2 324 128.5 306.3C131.8 259.3 152.1 216.9 183.3 185.3L215 217C221.9 223.9 232.2 225.9 241.2 222.2C250.2 218.5 256 209.7 256 200L256 88C256 74.7 245.3 64 232 64L120 64C110.3 64 101.5 69.8 97.8 78.8C94.1 87.8 96.2 98.1 103 105zM304 94.3C302.8 111.9 316 127.2 333.7 128.5C380.7 131.8 423.1 152.1 454.7 183.3L423 215C416.1 221.9 414.1 232.2 417.8 241.2C421.5 250.2 430.3 256 440 256L552 256C565.3 256 576 245.3 576 232L576 120C576 110.3 570.2 101.5 561.2 97.8C552.2 94.1 541.9 96.2 535 103L500 138C457.8 96.3 401.2 69.1 338.2 64.6C320.6 63.4 305.3 76.6 304 94.3zM105 537L140 502C182.2 543.7 238.8 570.9 301.8 575.4C319.4 576.6 334.7 563.4 336 545.7C337.3 528 324 512.8 306.3 511.5C259.3 508.2 216.9 487.9 185.3 456.7L217 425C223.9 418.1 225.9 407.8 222.2 398.8C218.5 389.8 209.7 384 200 384L88 384C74.7 384 64 394.7 64 408L64 520C64 529.7 69.8 538.5 78.8 542.2C87.8 545.9 98.1 543.8 105 537z"/></svg>
+      <span class="kpi-label">Cycle Time</span>
+    </button>
+    <p id="cycleTime">--</p>
+  </div>
+
+
+
+      <div class="kpi-card">
+    <button class="kpi-icon-btn" aria-label="OEE">
+     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.0.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path d="M32 432L32 496C32 522.5 53.5 544 80 544L130 544C170.6 544 210.4 533 245.2 512.1L378.7 432L285.4 432L220.5 470.9C206.5 479.3 191.6 485.6 176 489.9L176 423.5C185.7 417.9 193.8 409.8 199.4 400.1L398.2 400.1C465.3 400.1 526 379.5 568.5 329.5C573.1 324.1 573.1 316.2 568.5 310.7C526 260.6 465.3 240.1 398.2 240.1L199.4 240.1C193.8 230.4 185.7 222.3 176 216.7L176 150.3C191.6 154.5 206.6 160.9 220.5 169.3L285.4 208.2L378.7 208.2L245.2 128.1C210.4 107 170.6 96 130 96L80 96C53.5 96 32 117.5 32 144L32 432zM128 432L128 496L80 496L80 432L128 432zM128 144L128 208L80 208L80 144L128 144zM448 288C456.8 288 464 295.2 464 304L464 336C464 344.8 456.8 352 448 352C439.2 352 432 344.8 432 336L432 304C432 295.2 439.2 288 448 288z"/></svg>
+      <span class="kpi-label">OEE</span>
+    </button>
+    <p id="OEE">--</p>
+
+  </div>
+      <div class="kpi-card">
+    <button class="kpi-icon-btn" aria-label="Inventory Turnover">
+     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.0.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path d="M96 96C60.7 96 32 124.7 32 160L32 448C32 483.3 60.7 512 96 512L99.3 512C109.7 548.9 143.7 576 184 576C224.3 576 258.2 548.9 268.7 512L371.3 512C381.7 548.9 415.7 576 456 576C496.3 576 530.2 548.9 540.7 512L544 512C579.3 512 608 483.3 608 448L608 301.3C608 284.3 601.3 268 589.3 256L544 210.7C532 198.7 515.7 192 498.7 192L448 192L448 160C448 124.7 419.3 96 384 96L96 96zM544 301.3L544 352L448 352L448 256L498.7 256L544 301.3zM184 448C206.1 448 224 465.9 224 488C224 510.1 206.1 528 184 528C161.9 528 144 510.1 144 488C144 465.9 161.9 448 184 448zM416 488C416 465.9 433.9 448 456 448C478.1 448 496 465.9 496 488C496 510.1 478.1 528 456 528C433.9 528 416 510.1 416 488zM240 368C200.2 368 168 335.8 168 296C168 262.8 202.5 218 223.8 193.6C232.5 183.6 247.6 183.6 256.3 193.6C277.5 218 312.1 262.7 312.1 296C312.1 344 279.9 368 240.1 368z"/></svg>
+      <span class="kpi-label">Inventory Turnover</span>
+    </button>
+    <p id="Inventory Turnover">--</p>
+  </div>
+
+     <div class="kpi-card">
+    <button class="kpi-icon-btn" aria-label="Defect">
+     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.0.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path d="M160 96C124.7 96 96 124.7 96 160L96 480C96 515.3 124.7 544 160 544L480 544C515.3 544 544 515.3 544 480L544 160C544 124.7 515.3 96 480 96L160 96zM232 296L408 296C421.3 296 432 306.7 432 320C432 333.3 421.3 344 408 344L232 344C218.7 344 208 333.3 208 320C208 306.7 218.7 296 232 296z"/></svg>
+    <span class="kpi-label">Defect</span>
+</button>
+    <p id="Defect">--</p>
+  </div>
+    </section>
+</section>
+<section>
+  <div class="subset-2">
+    <div class="logo-grid">
+
+      <div class="logo-wrapper top-left">
+        <a href="asana.html">
+          <img src="./image/ChatGPT Image Sep 11, 2025, 07_26_22 PM.png" alt="Asana Logo" class="logo-inside" />
+        </a>
+      </div>
+
+      <div class="logo-wrapper top-right">
+        <a href="slack.html">
+          <img src="./image/ChatGPT Image Sep 11, 2025, 07_31_43 PM.png" alt="Slack Logo" class="logo-inside" />
+        </a>
+      </div>
+
+      <div class="logo-wrapper center">
+        <a href="trello.html">
+          <img src="./image/ChatGPT Image Sep 11, 2025, 07_37_04 PM.png" alt="Trello Logo" class="logo-inside" />
+        </a>
+      </div>
+
+      <div class="logo-wrapper bottom-left">
+        <a href="jira.html">
+          <img src="./image/ChatGPT Image Sep 11, 2025, 07_51_20 PM.png" alt="Jira Logo" class="logo-inside" />
+        </a>
+      </div>
+
+      <div class="logo-wrapper bottom-right">
+        <a href="github.html">
+          <img src="./image/create a circular im.png" alt="GitHub Logo" class="logo-inside" />
+        </a>
+      </div>
+
+      <div class="logo-wrapper mid-left">
+        <a href="doe.html">
+          <img src="./image/doecreate a circular im.png" alt="Figma Logo" class="logo-inside" />
+        </a>
+      </div>
+
+      <div class="logo-wrapper mid-right">
+        <a href="cpk.html">
+          <img src="./image/cpkcreate a circular im.png" alt="Notion Logo" class="logo-inside" />
+        </a>
+      </div>
+
+    </div>
+  </div>
+</section>
+    </body>
+    </html>
+
+    
+
+    <footer>
+      <p>© 2025 Mohit Manufacturing Analytics</p>
+    </footer>
+
+    <script src="./JSO.js"></script>
+  </body>
+</html>
